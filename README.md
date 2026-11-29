@@ -14,7 +14,11 @@ Haze Flow와 **완전히 독립**된 프로젝트입니다. Haze Flow 코드·DB
 
 주제 상세(복제하지 말고 링크): [제품 방향](docs/PRODUCT_DIRECTION.md) · [ActionProposal](docs/ACTION_PROPOSAL.md) · [AI Provider](docs/AI_PROVIDER.md) · [AI Failover](docs/AI_FAILOVER.md) · [Supabase](docs/SUPABASE_SETUP.md) · [S5-B Sync](docs/S5B_SYNC.md)
 
-## 지금 되는 것 (요약)
+## 현재 개발 상태
+
+제품 v0.1 개발은 일시 중단 상태입니다. 이 로컬 체크아웃은 원격 main보다 오래된 문서 브랜치입니다. 최신 원격 근거와 로컬 차이는 [구현·검증 상태](docs/PROJECT_STATUS.md)를 참고하세요.
+
+## 이 체크아웃의 기능 (요약)
 
 구현·검증 구분은 **PROJECT_GUIDE**가 기준이다. 요약만:
 
