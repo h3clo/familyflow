@@ -16,6 +16,10 @@ Haze Flow와는 **현재 별도 저장소·DB·배포**입니다. Haze 코드·D
 
 주제 상세(복제하지 말고 링크): [제품 방향](docs/PRODUCT_DIRECTION.md) · [ActionProposal](docs/ACTION_PROPOSAL.md) · [AI Provider](docs/AI_PROVIDER.md) · [AI Failover](docs/AI_FAILOVER.md) · [Supabase](docs/SUPABASE_SETUP.md) · [S5-B Sync](docs/S5B_SYNC.md) · [인계 이력](docs/handoff-history.md)
 
+## 개발 상태
+
+v0.1 개발 일시 중단은 해제되었다. **개발은 진행 중**이다. 구현·검증 기준은 [PROJECT_GUIDE](docs/PROJECT_GUIDE.md), 남은 UX 차이는 [PROJECT_STATUS](docs/PROJECT_STATUS.md).
+
 ## 지금 되는 것 (요약)
 
 구현·검증 구분은 **PROJECT_GUIDE**가 기준이다. 요약만:
